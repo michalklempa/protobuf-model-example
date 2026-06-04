@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package com.michalklempa.model;
+
+option java_package = "com.michalklempa.model";
+option java_outer_classname = "SailEventProto";
+
+message SailEvent {
+  double windSpeed = 2;
+  double speedOverGround = 4;
+  string name = 7;
+}
